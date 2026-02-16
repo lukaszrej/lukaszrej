@@ -1,6 +1,5 @@
-# 💫 About Me:
-Frontend developer focused on building scalable web applications with React and TypeScript. Experienced in clean, maintainable architectures and managing complex products, from greenfield projects to legacy refactoring. Committed to code quality, performance, and developer experience, following SOLID and Clean Code principles. Delivered commercial solutions for clients in Germany, Denmark, and Poland.
+# Łukasz Rej
+Frontend developer focused on building scalable web applications with React and TypeScript. Experienced in designing clean, maintainable architectures and managing complex products — from greenfield projects to legacy refactoring. Passionate about code quality, performance, and developer experience, following SOLID and Clean Code principles. Delivered commercial solutions for clients in Germany, Denmark, and Poland.
 
-
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=flat&logo=astro&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat&logo=Prisma&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=flat&logo=vitest&logoColor=FCC72B) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
+# Learn more in my resume
+https://lukaszrej.github.io/resume/
